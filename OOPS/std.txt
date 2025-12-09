@@ -1,0 +1,6 @@
+101 ABCD cse 98 87 89 88
+102 efgh ece 98 98 87 80
+103 IJKL ece 78 89 90 96
+104 mnop civil 89 78 90 97
+105 qrst ce 98 79 88 99
+106 UVWX cse 98 99 77 80
